@@ -8,7 +8,7 @@
 
 ###
 
-👨‍🎓 Estudante de Engenharia de Software na FIAP<br>🎓 Técnico em Informática pelo CEFET-MG
+👨‍🎓 Estudante de Jogos Digitais na PUC-SP<br>🎓 Técnico em Informática pelo CEFET-MG
 
 ###
 
