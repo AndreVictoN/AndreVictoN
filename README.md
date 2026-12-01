@@ -8,7 +8,7 @@
 
 ###
 
-👨‍🎓 Software Engineering student at FIAP<br>🎓 IT technician at CEFET-MG
+👨‍🎓 Game Development student at PUC-SP<br>🎓 IT technician at CEFET-MG
 
 ###
 
