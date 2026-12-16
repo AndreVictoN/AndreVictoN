@@ -4,15 +4,15 @@
 
 ###
 
-<h3 data-importer="text" align="center">Desenvolvedor de software e jogos brasileiro de 18 anos.</h3>
+<h3 data-importer="text" align="center">Desenvolvedor de software e jogos brasileiro de 18 anos, baseado em São Paulo.</h3>
 
 ###
 
-👨‍🎓 Estudante de Jogos Digitais na PUC-SP<br>🎓 Técnico em Informática pelo CEFET-MG
+👨‍🎓 Futuro estudante de Jogos Digitais na [PUC-SP](https://www.pucsp.br/home) (início em 2027)<br>🎓 Técnico em Informática na [UFCIMG](https://www.universidade.cefetmg.br/), buscando o estágio obrigatório
 
 ###
 
-🌎 Bilíngue (EN/PT-BR) - Proficiência C1 em inglês certificada pela Cambridge English<br>🎮 Apaixonado por desenvolvimento de jogos.<br>⌚ Interessado em desenvolvimento de software, sistemas backend, programação de jogos, APIs e bancos de dados.<br>📨 Entre em contato comigo: **andrevictorgnascimentodev@gmail.com**
+🌎 Bilíngue (EN/PT-BR) - Proficiência C1 em inglês certificada pela Cambridge English<br>🎮 Apaixonado por desenvolvimento de jogos.<br>⌚ Interessado em desenvolvimento de software e jogos, sistemas backend, programação de jogos, APIs e bancos de dados.<br>📨 Entre em contato comigo: **andrevictorgnascimentodev@gmail.com**
 
 ###
 
@@ -23,34 +23,83 @@
   <a href="https://hitmarker.net/andrenascimento" target="_blank">
     <img src="https://hitmarker.net/assets/hitmarker.png" width="52" height="50" alt="hitmarker logo"  />
   </a>
+  <a href="https://reviiz.itch.io/" target="_blank">
+    <img src="https://cdn.simpleicons.org/itchdotio/FA5C5C" width="52" height="50" alt="itch.io logo"  />
+  </a>
 </div>
 
 ###
 
-<h2 data-importer="text" align="left">⚙ Stack de Tecnologias</h2>
+<h2 data-importer="text" align="left">✨ Projetos em Destaque</h2>
 
 ###
+
+<h3 data-importer="text" align="left">💻 Projetos de Desenvolvimento de Software</h3>
+
+###
+
+🗺 [TodaSP](https://github.com/DAC-Developers-And-Coders/TodaSP) (2026) - Python | Web Scraper | Web Crawler | MongoDB | API<br>
+> Desenvolvimento de uma plataforma de dados urbanos em Python que coleta informações sobre transporte, saúde, segurança e demografia de São Paulo.
+
+📸 [Camssify](https://github.com/DAC-Developers-And-Coders/Camssify-JOVI-Python) (2026) - Python | OpenCV | Google APIs | OAuth<br>
+> Desenvolvimento de um sistema de organização de fotos com IA para ajudar estudantes, utilizando OpenCV, Google Gemini, OAuth e Google Drive.
+
+🎶 [MusicSpotlight](https://github.com/DAC-Developers-And-Coders/MusicSpotlight) (2026) - Python | Web Scraper | Web Crawler | FastAPI | Node.js | Tailwind CSS<br>
+> Desenvolvimento de web scraper e crawler em Python com Scrapy e curl_cffi para coletar dados musicais e armazená-los no MongoDB, acompanhando músicas, artistas e álbuns populares.
+
+🌌 [NebulaNoise](https://github.com/DAC-Developers-And-Coders/GS_NebulaNoise) (2026) - Python | Modelagem Matemática
+> Desenvolvimento de uma aplicação de terminal em Python para simular e monitorar instabilidades em sistemas de comunicação orbital, como satélites.
+
+###
+---
+
+<h3 data-importer="text" align="left">👾 Projetos de Desenvolvimento de Jogos</h3>
+
+###
+
+🎭 [Anxiety](https://github.com/AndreVictoN/TCC_Anxiety) (2025) - Unity | C# | Padrões de Projeto | Diálogo | Combate em Turnos<br>
+> Líder e principal desenvolvedor de um RPG narrativo baseado em pesquisas, com sistemas de diálogo, inventário, cutscenes e combate em turnos.
+
+💫 [SpinnerBlades](https://github.com/AndreVictoN/SpinnerBlades) (2026) - Unity | C# | Player vs. CPU | QTE | Button Mashing | Física 2D<br>
+> Programador e artista de sprites de um jogo de luta de peões desenvolvido em sete dias para uma game jam e publicado no itch.io.
+
+🎶 [RythmReaper](https://github.com/AndreVictoN/RythmReaper) (2024) - Unity | C# | Sincronização Musical | Pontuação | Vida<br>
+> Desenvolvedor principal de um jogo de ritmo criado para explorar a Unity, com gameplay sincronizada ao ritmo das músicas e sistemas de pontuação, vida e configuração de teclas.
+
+🦍 [MineKong](https://github.com/5byp8r/DonkeyKongGameLP1) (2024) - C++ | SFML | Game Loop | Física e Colisões
+> Programador e artista de sprites de um jogo de plataforma criado como um trabalho escolar, inspirado no clássico Donkey Kong.
+
+###
+
+
+<h2 data-importer="text" align="left">⚙ Stack de Tecnologias</h2>
+
+
+###
+
 
 <h4 data-importer="text" align="left">🔮 Linguagens</h4>
 
+
 ###
 
+
 <div data-importer="techs" align="left">
-&#x20; <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
 </div>
 
 ###
@@ -60,29 +109,33 @@
 ###
 
 <div data-importer="techs" align="left">
-&#x20; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=gamemakerstudio" height="40" alt="gamemakerstudio logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="godot logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=gamemakerstudio" height="40" alt="gamemakerstudio logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="godot logo"  />
 </div>
 
 ###
 
-<h4 data-importer="text" align="left">👨‍💻 Frameworks</h4>
+<h4 data-importer="text" align="left">👨‍💻 Frameworks / Desenvolvimento Web</h4>
 
 ###
 
 <div data-importer="techs" align="left">
-&#x20; <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi logo"  />
-&#x20; <img width="12" />
-&#x20; <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-&#x20; <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
+  <img width="12" />
 </div>
 
 ###
 
-<h4 data-importer="text" align="left">📂 Banco de Dados</h4>
+<h4 data-importer="text" align="left">📂 Bancos de Dados</h4>
 
 ###
 
@@ -105,10 +158,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=pycharm" height="40" alt="pycharm logo"  />
@@ -126,7 +175,7 @@
 
 ###
 
-<p data-importer="text" align="left">📌 Desenvolvimento focado em Unity<br>🎱 Programação de Gameplay<br>🧰 Mecânicas e Sistemas de Jogo<br>🥽 Desenvolvimento 2D e 3D<br>👨‍🔬 Física 2D<br>🧵 Animação 2D e Animação de UI<br>💥 VFX<br>🌊 Unity URP & Shader Graph<br>♟ Scriptable Objects<br>💨 DOTween<br>⏳ Coroutine<br>🖼 Pixel art com Aseprite</p>
+<p data-importer="text" align="left">📌 Desenvolvimento focado em Unity<br>🎱 Programação de Gameplay<br>🧰 Mecânicas e Sistemas de Jogo<br>🥽 Desenvolvimento 2D e 3D<br>👨‍🔬 Física 2D<br>🧵 Animação 2D e Animação de UI<br>💥 VFX<br>🌊 Unity URP & Shader Graph<br>♟ Scriptable Objects<br>💨 DOTween<br>⏳ Coroutines<br>🖼 Pixel art com Aseprite</p>
 
 ###
 
@@ -143,33 +192,6 @@
 🔌 Desenvolvimento de APIs REST<br>
 🧪 Debugging e Troubleshooting
 </p>
-
-###
-
-
-<h2 data-importer="text" align="left">✨ Projetos em Destaque</h2>
-
-###
-
-<h3 data-importer="text" align="left">💻 Projetos de Desenvolvimento de Software</h3>
-
-###
-
-🗺 [TodaSP](https://github.com/DAC-Developers-And-Coders/TodaSP) - Python | Web Scraper | Web Crawler | MongoDB | API<br>
-📸 [Camssify](https://github.com/DAC-Developers-And-Coders/Camssify-JOVI-Python) - Python | OpenCV | Google APIs | OAuth<br>
-🎶 [MusicSpotlight](https://github.com/DAC-Developers-And-Coders/MusicSpotlight) - Python | Web Scraper | Web Crawler | FastAPI | Node.js | Tailwind CSS<br>
-🌌 [NebulaNoise](https://github.com/DAC-Developers-And-Coders/GS_NebulaNoise) - Python | Modelagem Matemática
-
-###
-
-<h3 data-importer="text" align="left">👾 Projetos de Desenvolvimento de Jogos</h3>
-
-###
-
-🎭 [Anxiety](https://github.com/AndreVictoN/TCC_Anxiety) - Unity | C# | Padrões de Projetos | Diálogo | Combate em Turnos<br>
-🎶 [RythmReaper](https://github.com/AndreVictoN/RythmReaper) - Unity | C# | Sincronização Musical | Pontuação | Vida<br>
-💫 [SpinnerBlades](https://github.com/AndreVictoN/SpinnerBlades) - Unity | C# | Player vs. CPU | QTE | Button Mashing | Física 2D<br>
-🦍 [MineKong](https://github.com/5byp8r/DonkeyKongGameLP1) - C++ | SFML | Game Loop | Física e Colisões
 
 ###
 
