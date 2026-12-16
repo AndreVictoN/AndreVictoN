@@ -42,7 +42,7 @@
 > Developed a Python urban-data platform collecting São Paulo transport, health, safety and demographic data.
 
 📸 [Camssify](https://github.com/DAC-Developers-And-Coders/Camssify-JOVI-Python) (2026) - Python | OpenCV | Google APIs | OAuth<br>
-> Developed an AI-powered photo-organisation system to help students, using OpenCV, Google Gemini, OAuth and Google Drive.
+> Developed an AI-powered photo organization system to help students, using OpenCV, Google Gemini, OAuth and Google Drive.
 
 🎶 [MusicSpotlight](https://github.com/DAC-Developers-And-Coders/MusicSpotlight) (2026) - Python | Web Scraper | Web Crawler | FastAPI | Node.js | Tailwind CSS<br>
 > Developed a Python-based web scraper and crawler using Scrapy and curl_cffi to collect music data and store it in MongoDB to track popular songs, artists, and albums.
