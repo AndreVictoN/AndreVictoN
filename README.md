@@ -61,10 +61,10 @@
 > Lead developer of a research-backed narrative RPG with dialogue, inventory, cutscene and turn-based combat systems.
 
 💫 [SpinnerBlades](https://github.com/AndreVictoN/SpinnerBlades) (2026) - Unity | C# | Player vs. CPU | QTE | Button Mashing | 2D Physics<br>
-> Gameplay programmer and sprite artist for a seven-day game-jam fighting game published on itch.io.
+> Gameplay programmer and sprite artist for a seven-day game-jam spinning top fighting game published on itch.io.
 
 🎶 [RythmReaper](https://github.com/AndreVictoN/RythmReaper) (2024) - Unity | C# | Music Synchronization | Scoring | Health<br>
-> Lead developer of a rhythm game made to explore Unity engine, with beat-synchronized gameplay, score, health and key binding systems.
+> Lead developer of a rhythm game made to explore Unity engine, with beat-synchronized gameplay, score, health, and key binding systems.
 
 🦍 [MineKong](https://github.com/5byp8r/DonkeyKongGameLP1) (2024) - C++ | SFML | Game Loop | Physics & Collisions
 > Gameplay programmer and sprite artist for a school project platform game inspired by the classic Donkey Kong.
